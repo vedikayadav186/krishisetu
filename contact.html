@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - AgroRent</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+            <i class="fas fa-tractor"></i>
+            <span>AgroRent</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="howitworks.html">How it Works?</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="auth-buttons">
+            <button class="btn-login">Login</button>
+            <button class="btn-signup">Sign Up Free</button>
+        </div>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <div class="contact-hero-content">
+            <h1>We're Here to <span>Help</span></h1>
+            <p class="subtitle">Get in touch with our team for any questions about renting equipment or listing your own</p>
+        </div>
+    </section>
+
+    <!-- Contact Options -->
+    <section class="contact-options">
+        <div class="contact-cards">
+            <div class="contact-card">
+                <i class="fas fa-phone-alt"></i>
+                <h3>Call Us</h3>
+                <p>Speak directly with our support team</p>
+                <a href="tel:+18005550199">+1 (800) 555-0199</a>
+                <small>Monday-Friday, 8AM-8PM IST</small>
+            </div>
+            
+            <div class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <h3>Email Us</h3>
+                <p>Send us a message and we'll respond quickly</p>
+                <a href="mailto:support@agrorent.com">support@agrorent.com</a>
+                <small>Typically respond within 4 hours</small>
+            </div>
+            
+            <div class="contact-card">
+                <i class="fas fa-comment-dots"></i>
+                <h3>Live Chat</h3>
+                <p>Chat with our support agents in real-time</p>
+                <button class="btn-signup">Start Chat</button>
+                <small>Available 24/7 for urgent inquiries</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+        <div class="form-container">
+            <h2>Send us a <span>Message</span></h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="Enter your phone number">
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <select id="subject" required>
+                        <option value="">Select a subject</option>
+                        <option value="renting">Renting Equipment</option>
+                        <option value="listing">Listing Equipment</option>
+                        <option value="technical">Technical Support</option>
+                        <option value="billing">Billing Inquiry</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group full-width">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" placeholder="How can we help you?" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn-signup">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Office Locations -->
+    <section class="office-locations">
+        <h2>Our <span>Office Locations</span></h2>
+        
+        <div class="office-cards">
+            <div class="office-card">
+                <h3>Head Office</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Farm Tech Park, Sector 22, Gurugram, Haryana 122001</p>
+                <p><i class="fas fa-phone"></i> +91 11 2354 6789</p>
+                <p><i class="fas fa-clock"></i> Monday-Friday: 9AM-6PM</p>
+            </div>
+            
+            <div class="office-card">
+                <h3>Punjab Regional Office</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 45 Green Fields, Ludhiana, Punjab 141001</p>
+                <p><i class="fas fa-phone"></i> +91 16 1234 5678</p>
+                <p><i class="fas fa-clock"></i> Monday-Saturday: 8AM-8PM</p>
+            </div>
+            
+            <div class="office-card">
+                <h3>Maharashtra Regional Office</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 78 Agri Complex, Nashik, Maharashtra 422001</p>
+                <p><i class="fas fa-phone"></i> +91 25 3256 7890</p>
+                <p><i class="fas fa-clock"></i> Monday-Saturday: 8AM-8PM</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Preview -->
+    <section class="faq-preview">
+        <h2>Quick <span>Answers</span></h2>
+        <div class="quick-answers">
+            <div class="answer-item">
+                <h3>How quickly can I get equipment delivered?</h3>
+                <p>For standard rentals, we deliver within 24-48 hours of booking confirmation. Emergency deliveries may be available in some regions.</p>
+            </div>
+            
+            <div class="answer-item">
+                <h3>What payment methods do you accept?</h3>
+                <p>We accept all major credit/debit cards, UPI, net banking, and also offer cash on delivery in select areas.</p>
+            </div>
+            
+            <div class="answer-item">
+                <h3>Do you provide equipment operators?</h3>
+                <p>Yes, we can arrange trained operators for an additional fee. Please specify this requirement when booking.</p>
+            </div>
+        </div>
+        <p class="more-help">Need more help? <a href="howitworks.html#faq">Visit our full FAQ section</a></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo">
+                    <i class="fas fa-tractor"></i>
+                    <span>AgroRent</span>
+                </div>
+                <p>India's #1 farm equipment rental platform.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="howitworks.html">How It Works</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Testimonials</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Safety Policy</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Get farming tips and offers.</p>
+                <div class="newsletter">
+                    <input type="email" placeholder="Your Email">
+                    <button><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>© 2023 AgroRent. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

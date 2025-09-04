@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroRent - Farm Equipment Rental</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+            <i class="fas fa-tractor"></i>
+            <span>AgroRent</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="howitworks.html">How it Works?</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="auth-buttons">
+            <button class="btn-login">Login</button>
+            <button class="btn-signup"><a href="signup.html"> Sign Up Free </a></button>
+        </div>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Your <span>Farm's Power</span> Just One Click Away!</h1>
+            <p class="subtitle">500+ verified equipment | 24/7 support | Flexible rentals</p>
+            
+            <div class="value-props">
+                <div class="prop">
+                    <i class="fas fa-truck"></i>
+                    <span>Free Delivery</span>
+                </div>
+                <div class="prop">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Insurance Included</span>
+                </div>
+                <div class="prop">
+                    <i class="fas fa-rupee-sign"></i>
+                    <span>No Hidden Fees</span>
+                </div>
+            </div>
+
+            <div class="search-container">
+                <div class="search-tabs">
+                    <button class="active">Rent Equipment</button>
+                    <button>Buy/Sell</button>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Tractors, harvesters, irrigation...">
+                    <select>
+                        <option>Location</option>
+                        <option>Punjab</option>
+                        <option>Maharashtra</option>
+                    </select>
+                    <button class="search-btn">Search <i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="Field.jpg" alt="Modern tractor">
+        </div>
+    </section>
+
+    <!-- Equipment Section -->
+    <section class="equipment-section">
+        <div class="section-header">
+            <h2>Trending This Season</h2>
+            <a href="#" class="see-all">See All <i class="fas fa-arrow-right"></i></a>
+        </div>
+        
+        <div class="equipment-grid">
+            <!-- Card 1 -->
+            <div class="equipment-card featured">
+                <div class="badge">BESTSELLER</div>
+                <img src="john-deere-5050d.webp" alt="John Deere 5050">
+                <div class="card-details">
+                    <h3>John Deere 5050</h3>
+                    <div class="specs">
+                        <span><i class="fas fa-horse-head"></i> 45 HP</span>
+                        <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                    </div>
+                    <div class="price">₹1,200 <small>/day</small></div>
+                    <div class="rating">
+                        ⭐⭐⭐⭐☆ (4.2) 
+                        <span class="reviews">128 reviews</span>
+                    </div>
+                    <button class="btn-rent">Instant Book</button>
+                </div>
+            </div>
+            
+            <!-- Card 2 -->
+            <div class="equipment-card">
+                <img src="kubota-dc-68g-harvesting-machine.jpg" alt="Kubota Harvester">
+                <div class="card-details">
+                    <h3>Kubota Harvester</h3>
+                    <div class="specs">
+                        <span><i class="fas fa-horse-head"></i> 60 HP</span>
+                        <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                    </div>
+                    <div class="price">₹2,500 <small>/day</small></div>
+                    <div class="rating">
+                        ⭐⭐⭐⭐⭐ (4.8) 
+                        <span class="reviews">92 reviews</span>
+                    </div>
+                    <button class="btn-rent">Instant Book</button>
+                </div>
+            </div>
+            
+            <!-- Card 3-6 (Similar structure) -->
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="benefits">
+        <h2>Why Farmers <span>Trust Us</span></h2>
+        
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <i class="fas fa-check-circle"></i>
+                <h3>Verified Owners</h3>
+                <p>All equipment undergoes strict quality checks.</p>
+            </div>
+            
+            <div class="benefit-card">
+                <i class="fas fa-clock"></i>
+                <h3>Flexible Rentals</h3>
+                <p>Rent by hour, day, or month.</p>
+            </div>
+            
+            <div class="benefit-card">
+                <i class="fas fa-headset"></i>
+                <h3>24/7 Support</h3>
+                <p>Dedicated helpline for farmers.</p>
+            </div>
+            
+            <div class="benefit-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Pan-India Network</h3>
+                <p>Serve 150+ districts.</p>
+            </div>
+        </div>
+    </section>
+
+   
+    <!-- Farmer's Corner -->
+    <section class="knowledge-hub">
+        <div class="section-header">
+            <h2>Farmer's Corner</h2>
+            <a href="#" class="see-all">View All <i class="fas fa-arrow-right"></i></a>
+        </div>
+        
+        <div class="article-grid">
+            <div class="article-card">
+                <img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ce?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80">
+                <div class="article-content">
+                    <span class="category">TECHNIQUES</span>
+                    <h3>5 Organic Farming Hacks</h3>
+                    <p class="excerpt">Learn how to reduce costs while maintaining soil health...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            
+            <!-- 2 more articles -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo">
+                    <i class="fas fa-tractor"></i>
+                    <span>AgroRent</span>
+                </div>
+                <p>India's #1 farm equipment rental platform.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">How It Works</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Testimonials</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Safety Policy</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Get farming tips and offers.</p>
+                <div class="newsletter">
+                    <input type="email" placeholder="Your Email">
+                    <button><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>© 2023 AgroRent. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
